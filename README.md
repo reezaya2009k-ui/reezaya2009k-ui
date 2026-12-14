@@ -1,6 +1,6 @@
 # Mohammad Javad Alinaghi 👋
 
-سازندهٔ بازی‌ها و نرم‌افزارهای فارسی؛ از ربات و مینی‌اپ تلگرام تا شبیه‌ساز ژئوپلیتیک و حسابداری هوشمند.
+عضو جامعه Ai فارسی زبانان و محقق web3 و امنیت سایبری کوانتومی
 
 Builder of Persian games and software — from Telegram bots and Mini Apps to a geopolitical simulator and smart accounting.
 
