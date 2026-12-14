@@ -75,7 +75,7 @@ A Persian-first multi-agent AI operating layer connecting games, simulation, edu
 
 <div align="center">
 
-<a href="https://t.me/fighter_radar"><img src="./assets/fighter-radar-logo.png" width="180" alt="Fighter Radar | فایتر رادار" /></a>
+<a href="https://t.me/fighter_radar"><img src="./assets/fighter-radar-logo.jpg" width="180" alt="Fighter Radar | فایتر رادار" /></a>
 
 ### Fighter Radar | فایتر رادار
 
