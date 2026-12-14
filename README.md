@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner-v3.svg" width="100%" alt="Mohammad Javad — AI Researcher and Cybersecurity Researcher" />
+<img src="./assets/banner-v4.svg" width="100%" alt="Mohammad Javad — AI Researcher and Cybersecurity Researcher" />
 
 ### Mohammad Javad
 
@@ -21,7 +21,7 @@ I build Persian-first intelligent systems, secure digital products and interacti
 
 <br />
 
-**[Flagship](#flagship)** · **[Selected Work](#selected-work)** · **[Stack](#stack)** · **[Research](#research)** · **[Connect](#connect)**
+**[Flagship](#flagship)** · **[Blockchain](#blockchain)** · **[Selected Work](#selected-work)** · **[Stack](#stack)** · **[Research](#research)** · **[Connect](#connect)**
 
 <img src="./assets/typing.svg" width="100%" alt="Building Persian-first AI agents, living strategy worlds and quantum cybersecurity research" />
 
@@ -57,6 +57,31 @@ A Persian-first multi-agent AI operating layer connecting games, simulation, edu
 **[Explore PERSIAN NEXUS AI →](https://github.com/reezaya2009k-ui/persian-nexus-ai)**
 
 </div>
+
+
+<a id="blockchain"></a>
+
+## ⛓️ Blockchain & Web3 — Open Source Labs
+
+I learn protocols by building them. These labs are small enough to read, real enough to run, and honest about their limits — code, tests, architecture and roadmaps included.
+
+<div align="center">
+
+<a href="./blockchain/blockchain-core-lab"><img src="./assets/cards/blockchain-core-lab.svg" width="49%" alt="Blockchain Core Lab" /></a>
+<a href="./blockchain/smart-contract-security-lab"><img src="./assets/cards/smart-contract-security-lab.svg" width="49%" alt="Smart Contract Security Lab" /></a>
+<a href="./blockchain/post-quantum-web3-lab"><img src="./assets/cards/post-quantum-web3-lab.svg" width="49%" alt="Post-Quantum Web3 Lab" /></a>
+
+</div>
+
+| Lab | Inside | Tests |
+|---|---|---|
+| ⛓️ [**Blockchain Core Lab**](./blockchain/blockchain-core-lab) | Blocks, transactions, Merkle proofs, proof of work, mempool rules, chain validation, CLI | 25 |
+| 🛡️ [**Smart Contract Security Lab**](./blockchain/smart-contract-security-lab) | Secure vs. vulnerable Solidity pairs + a static analyzer for reentrancy, `tx.origin`, `delegatecall` and more | 28 |
+| 🔐 [**Post-Quantum Web3 Lab**](./blockchain/post-quantum-web3-lab) | Lamport one-time signatures, Merkle authentication, wallet migration simulator, quantum-risk scoring | 34 |
+
+**[Read the open-source notes →](./docs/blockchain-open-source.md)** · **[Research notes →](./docs/research-notes.md)**
+
+> Educational research code — not production custody software. Limits are written down, not hidden.
 
 <a id="selected-work"></a>
 
@@ -179,6 +204,7 @@ flowchart TD
 
 - 🧠 Deepening **PERSIAN NEXUS AI** — agents, memory and safety for Persian speakers.
 - 👑 Growing the **Fighter Empire** ecosystem and its Mini App.
+- ⛓️ Building **blockchain protocol labs** — consensus mechanics, contract security and post-quantum wallet migration.
 - 🔐 Researching **post-quantum security** and Web3 systems.
 - 🎓 Learning computer science and AI toward university readiness — and building the platform for it.
 

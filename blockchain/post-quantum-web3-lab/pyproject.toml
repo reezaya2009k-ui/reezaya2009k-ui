@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "post-quantum-web3-lab"
+version = "0.1.0"
+description = "Educational post-quantum security lab for Web3: Lamport one-time signatures, Merkle-tree signatures, hash commitments, wallet migration simulation, and quantum risk assessment. Python standard library only."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Mohammad Javad" }]
+keywords = ["post-quantum", "cryptography", "lamport", "merkle-tree", "web3", "hash-based-signatures"]
+dependencies = []
+
+[project.scripts]
+pqweb3 = "pqweb3.cli:main"
+
+[tool.setuptools]
+packages = ["pqweb3"]

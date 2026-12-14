@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "blockchain-core-lab"
+version = "0.1.0"
+description = "An educational blockchain in pure Python stdlib: blocks, Merkle trees, proof of work, wallets and a CLI."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Mohammad Javad" }]
+keywords = ["blockchain", "merkle-tree", "proof-of-work", "education", "python"]
+dependencies = []
+
+[project.scripts]
+blockchain-core-lab = "blockchain_core_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,220 @@
+{
+  "tool": "smart-contract-security-lab analyzer",
+  "version": "0.1.0",
+  "generated_at": "2026-12-14T15:17:55+00:00",
+  "disclaimer": "Educational heuristic scan only. Findings are prompts for manual review, not proof of a vulnerability, and a clean scan is not proof of safety. Never deploy the vulnerable example contracts.",
+  "scanned_files": [
+    "contracts/vulnerable/VulnerableEscrow.sol",
+    "contracts/vulnerable/VulnerableToken.sol",
+    "contracts/vulnerable/VulnerableVault.sol"
+  ],
+  "summary": {
+    "files_scanned": 3,
+    "total_findings": 16,
+    "by_severity": {
+      "high": 8,
+      "medium": 8
+    },
+    "by_rule": {
+      "SCS001": 5,
+      "SCS002": 2,
+      "SCS003": 1,
+      "SCS004": 5,
+      "SCS005": 3
+    }
+  },
+  "findings": [
+    {
+      "rule_id": "SCS002",
+      "title": "Authorization with tx.origin",
+      "severity": "high",
+      "category": "access-control",
+      "file": "contracts/vulnerable/VulnerableEscrow.sol",
+      "line": 52,
+      "column": 17,
+      "snippet": "require(tx.origin == buyer, \"only buyer releases\");",
+      "message": "tx.origin used; it identifies the transaction starter, not the immediate caller, and must not authorize actions.",
+      "recommendation": "Authorize with msg.sender, never with tx.origin."
+    },
+    {
+      "rule_id": "SCS001",
+      "title": "Reentrancy risk: external call before state update",
+      "severity": "high",
+      "category": "reentrancy",
+      "file": "contracts/vulnerable/VulnerableEscrow.sol",
+      "line": 54,
+      "column": 24,
+      "snippet": "payable(seller).send(amount);",
+      "message": "In release(), an external call happens before state variable 'state' is updated and no reentrancy guard was found; the receiver can re-enter with stale state.",
+      "recommendation": "Follow checks-effects-interactions: update all state before the external call, and add a reentrancy guard (mutex) on functions that move value."
+    },
+    {
+      "rule_id": "SCS004",
+      "title": "Unchecked low-level call return value",
+      "severity": "medium",
+      "category": "unchecked-call",
+      "file": "contracts/vulnerable/VulnerableEscrow.sol",
+      "line": 54,
+      "column": 24,
+      "snippet": "payable(seller).send(amount);",
+      "message": "Return value of .send is not checked; failure would be silently ignored.",
+      "recommendation": "Capture the success flag and require it: (bool ok, ) = target.call{value: amount}(\"\"); require(ok, \"...\");"
+    },
+    {
+      "rule_id": "SCS005",
+      "title": "Timestamp dependence",
+      "severity": "medium",
+      "category": "timestamp",
+      "file": "contracts/vulnerable/VulnerableEscrow.sol",
+      "line": 66,
+      "column": 17,
+      "snippet": "require(block.timestamp == deadline, \"not exactly at deadline\");",
+      "message": "block.timestamp feeds randomness, modulo, or an exact comparison; a block producer can bias the result.",
+      "recommendation": "Never derive randomness from block.timestamp. For deadlines, use generous windows and >= / <= comparisons instead of exact equality; consider block numbers or a verifiable randomness source where fairness matters."
+    },
+    {
+      "rule_id": "SCS001",
+      "title": "Reentrancy risk: external call before state update",
+      "severity": "high",
+      "category": "reentrancy",
+      "file": "contracts/vulnerable/VulnerableEscrow.sol",
+      "line": 67,
+      "column": 23,
+      "snippet": "payable(buyer).call{value: amount}(\"\");",
+      "message": "In refund(), an external call happens before state variable 'state' is updated and no reentrancy guard was found; the receiver can re-enter with stale state.",
+      "recommendation": "Follow checks-effects-interactions: update all state before the external call, and add a reentrancy guard (mutex) on functions that move value."
+    },
+    {
+      "rule_id": "SCS004",
+      "title": "Unchecked low-level call return value",
+      "severity": "medium",
+      "category": "unchecked-call",
+      "file": "contracts/vulnerable/VulnerableEscrow.sol",
+      "line": 67,
+      "column": 23,
+      "snippet": "payable(buyer).call{value: amount}(\"\");",
+      "message": "Return value of .call is not checked; failure would be silently ignored.",
+      "recommendation": "Capture the success flag and require it: (bool ok, ) = target.call{value: amount}(\"\"); require(ok, \"...\");"
+    },
+    {
+      "rule_id": "SCS002",
+      "title": "Authorization with tx.origin",
+      "severity": "high",
+      "category": "access-control",
+      "file": "contracts/vulnerable/VulnerableToken.sol",
+      "line": 44,
+      "column": 17,
+      "snippet": "require(tx.origin == owner, \"only owner mints\");",
+      "message": "tx.origin used; it identifies the transaction starter, not the immediate caller, and must not authorize actions.",
+      "recommendation": "Authorize with msg.sender, never with tx.origin."
+    },
+    {
+      "rule_id": "SCS003",
+      "title": "Use of delegatecall",
+      "severity": "high",
+      "category": "delegatecall",
+      "file": "contracts/vulnerable/VulnerableToken.sol",
+      "line": 57,
+      "column": 14,
+      "snippet": "logic.delegatecall(data);",
+      "message": "delegatecall executes foreign code against this contract's storage; a hostile or upgraded target can take it over.",
+      "recommendation": "Avoid delegatecall unless the target is immutable and fully trusted, the storage layout is carefully managed, and the call is restricted to a trusted role. Prefer plain calls or libraries with a fixed, audited implementation."
+    },
+    {
+      "rule_id": "SCS005",
+      "title": "Timestamp dependence",
+      "severity": "medium",
+      "category": "timestamp",
+      "file": "contracts/vulnerable/VulnerableToken.sol",
+      "line": 68,
+      "column": 40,
+      "snippet": "keccak256(abi.encodePacked(block.timestamp, msg.sender))",
+      "message": "block.timestamp feeds randomness, modulo, or an exact comparison; a block producer can bias the result.",
+      "recommendation": "Never derive randomness from block.timestamp. For deadlines, use generous windows and >= / <= comparisons instead of exact equality; consider block numbers or a verifiable randomness source where fairness matters."
+    },
+    {
+      "rule_id": "SCS001",
+      "title": "Reentrancy risk: external call before state update",
+      "severity": "high",
+      "category": "reentrancy",
+      "file": "contracts/vulnerable/VulnerableToken.sol",
+      "line": 71,
+      "column": 28,
+      "snippet": "payable(msg.sender).call{value: reward}(\"\");",
+      "message": "In claimReward(), an external call happens before state variable 'claimedReward' is updated and no reentrancy guard was found; the receiver can re-enter with stale state.",
+      "recommendation": "Follow checks-effects-interactions: update all state before the external call, and add a reentrancy guard (mutex) on functions that move value."
+    },
+    {
+      "rule_id": "SCS004",
+      "title": "Unchecked low-level call return value",
+      "severity": "medium",
+      "category": "unchecked-call",
+      "file": "contracts/vulnerable/VulnerableToken.sol",
+      "line": 71,
+      "column": 28,
+      "snippet": "payable(msg.sender).call{value: reward}(\"\");",
+      "message": "Return value of .call is not checked; failure would be silently ignored.",
+      "recommendation": "Capture the success flag and require it: (bool ok, ) = target.call{value: amount}(\"\"); require(ok, \"...\");"
+    },
+    {
+      "rule_id": "SCS001",
+      "title": "Reentrancy risk: external call before state update",
+      "severity": "high",
+      "category": "reentrancy",
+      "file": "contracts/vulnerable/VulnerableVault.sol",
+      "line": 33,
+      "column": 28,
+      "snippet": "payable(msg.sender).call{value: amount}(\"\");",
+      "message": "In withdraw(), an external call happens before state variable 'balances' is updated and no reentrancy guard was found; the receiver can re-enter with stale state.",
+      "recommendation": "Follow checks-effects-interactions: update all state before the external call, and add a reentrancy guard (mutex) on functions that move value."
+    },
+    {
+      "rule_id": "SCS004",
+      "title": "Unchecked low-level call return value",
+      "severity": "medium",
+      "category": "unchecked-call",
+      "file": "contracts/vulnerable/VulnerableVault.sol",
+      "line": 33,
+      "column": 28,
+      "snippet": "payable(msg.sender).call{value: amount}(\"\");",
+      "message": "Return value of .call is not checked; failure would be silently ignored.",
+      "recommendation": "Capture the success flag and require it: (bool ok, ) = target.call{value: amount}(\"\"); require(ok, \"...\");"
+    },
+    {
+      "rule_id": "SCS005",
+      "title": "Timestamp dependence",
+      "severity": "medium",
+      "category": "timestamp",
+      "file": "contracts/vulnerable/VulnerableVault.sol",
+      "line": 45,
+      "column": 13,
+      "snippet": "if (block.timestamp % 2 == 0) {",
+      "message": "block.timestamp feeds randomness, modulo, or an exact comparison; a block producer can bias the result.",
+      "recommendation": "Never derive randomness from block.timestamp. For deadlines, use generous windows and >= / <= comparisons instead of exact equality; consider block numbers or a verifiable randomness source where fairness matters."
+    },
+    {
+      "rule_id": "SCS001",
+      "title": "Reentrancy risk: external call before state update",
+      "severity": "high",
+      "category": "reentrancy",
+      "file": "contracts/vulnerable/VulnerableVault.sol",
+      "line": 46,
+      "column": 32,
+      "snippet": "payable(msg.sender).call{value: bonusAmount}(\"\");",
+      "message": "In claimBonus(), an external call happens before state variable 'claimedBonus' is updated and no reentrancy guard was found; the receiver can re-enter with stale state.",
+      "recommendation": "Follow checks-effects-interactions: update all state before the external call, and add a reentrancy guard (mutex) on functions that move value."
+    },
+    {
+      "rule_id": "SCS004",
+      "title": "Unchecked low-level call return value",
+      "severity": "medium",
+      "category": "unchecked-call",
+      "file": "contracts/vulnerable/VulnerableVault.sol",
+      "line": 46,
+      "column": 32,
+      "snippet": "payable(msg.sender).call{value: bonusAmount}(\"\");",
+      "message": "Return value of .call is not checked; failure would be silently ignored.",
+      "recommendation": "Capture the success flag and require it: (bool ok, ) = target.call{value: amount}(\"\"); require(ok, \"...\");"
+    }
+  ]
+}

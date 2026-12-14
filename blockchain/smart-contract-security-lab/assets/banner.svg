@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Smart Contract Security Lab — Mmd 9946">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.55" stop-color="#101a33"/>
+      <stop offset="1" stop-color="#0a2e2a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+
+  <!-- animated scan line -->
+  <rect x="0" y="0" width="3" height="320" fill="url(#accent)" opacity="0.55">
+    <animate attributeName="x" values="-10;1210;-10" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.55;0.55;0" keyTimes="0;0.08;0.92;1" dur="9s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- shield -->
+  <g transform="translate(92,58)">
+    <path d="M70 0 L140 26 V92 C140 150 108 186 70 204 C32 186 0 150 0 92 V26 Z"
+          fill="#0f172a" fill-opacity="0.72" stroke="url(#accent)" stroke-width="4" stroke-linejoin="round">
+      <animate attributeName="stroke-opacity" values="1;0.45;1" dur="3.2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M42 100 L64 124 L102 76" fill="none" stroke="#34d399" stroke-width="10"
+          stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="90" stroke-dashoffset="90">
+      <animate attributeName="stroke-dashoffset" values="90;0;0;90" keyTimes="0;0.35;0.85;1" dur="4.5s" repeatCount="indefinite"/>
+    </path>
+    <circle cx="70" cy="102" r="52" fill="none" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="2">
+      <animate attributeName="r" values="46;60;46" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-opacity" values="0.45;0.05;0.45" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- title -->
+  <text x="300" y="112" font-family="'Segoe UI', Arial, sans-serif" font-size="47" font-weight="800" fill="#f8fafc" letter-spacing="1">SMART CONTRACT</text>
+  <text x="300" y="168" font-family="'Segoe UI', Arial, sans-serif" font-size="47" font-weight="800" fill="url(#accent)" letter-spacing="1">SECURITY LAB</text>
+  <text x="302" y="208" font-family="'Segoe UI', Arial, sans-serif" font-size="20" fill="#cbd5e1">Vulnerable vs. secure Solidity · heuristic static analyzer · stdlib only</text>
+
+  <!-- rule chips -->
+  <g font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#a5f3fc">
+    <g>
+      <rect x="300" y="232" width="150" height="32" rx="16" fill="#164e63" fill-opacity="0.55" stroke="#22d3ee" stroke-opacity="0.5"/>
+      <text x="375" y="253" text-anchor="middle">reentrancy</text>
+      <animate attributeName="opacity" values="1;0.55;1" dur="2.6s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="464" y="232" width="118" height="32" rx="16" fill="#312e81" fill-opacity="0.55" stroke="#818cf8" stroke-opacity="0.5"/>
+      <text x="523" y="253" text-anchor="middle">tx.origin</text>
+      <animate attributeName="opacity" values="0.55;1;0.55" dur="2.6s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="596" y="232" width="150" height="32" rx="16" fill="#064e3b" fill-opacity="0.55" stroke="#34d399" stroke-opacity="0.5"/>
+      <text x="671" y="253" text-anchor="middle">delegatecall</text>
+      <animate attributeName="opacity" values="1;0.55;1" dur="3.1s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="760" y="232" width="168" height="32" rx="16" fill="#164e63" fill-opacity="0.55" stroke="#22d3ee" stroke-opacity="0.5"/>
+      <text x="844" y="253" text-anchor="middle">unchecked call</text>
+      <animate attributeName="opacity" values="0.55;1;0.55" dur="3.1s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- signature -->
+  <text x="1136" y="86" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="44" font-weight="700" fill="#f8fafc">Mmd<tspan fill="url(#accent)"> / </tspan>9946</text>
+  <text x="1136" y="118" text-anchor="end" font-family="'Segoe UI', Arial, sans-serif" font-size="17" fill="#94a3b8">Mohammad Javad · @Mmd_9946</text>
+  <text x="1136" y="292" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#fbbf24">⚠ educational — do not deploy</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Blockchain Core Lab by Mohammad Javad — Mmd 9946">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1026"/>
+      <stop offset="0.55" stop-color="#101a3d"/>
+      <stop offset="1" stop-color="#0a2e35"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="0.5" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <style>
+      .title { font: 700 64px 'Segoe UI', system-ui, sans-serif; fill: #f8fafc; letter-spacing: 1px; }
+      .sub   { font: 400 25px 'Segoe UI', system-ui, sans-serif; fill: #cbd5e1; }
+      .mono  { font: 600 19px 'Consolas', 'Courier New', monospace; fill: #7dd3fc; }
+      .badge { font: 700 30px 'Consolas', 'Courier New', monospace; fill: #0b1026; }
+      .link  { stroke: url(#accent); stroke-width: 3; stroke-dasharray: 8 7; fill: none;
+               animation: flow 1.6s linear infinite; }
+      .block { fill: rgba(56,189,248,0.08); stroke: url(#accent); stroke-width: 2.5; }
+      .node  { fill: #38bdf8; animation: pulse 2.4s ease-in-out infinite; }
+      .node2 { fill: #34d399; animation: pulse 2.4s ease-in-out 0.8s infinite; }
+      .node3 { fill: #818cf8; animation: pulse 2.4s ease-in-out 1.6s infinite; }
+      .float { animation: float 5s ease-in-out infinite; }
+      @keyframes flow  { to { stroke-dashoffset: -30; } }
+      @keyframes pulse { 0%,100% { opacity: .45; } 50% { opacity: 1; } }
+      @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <rect x="0" y="354" width="1200" height="6" fill="url(#accent)"/>
+
+  <!-- chain of blocks -->
+  <g class="float">
+    <path class="link" d="M120 108 H268 M392 108 H540 M664 108 H812"/>
+    <g>
+      <rect class="block" x="44"  y="70" width="76" height="76" rx="14"/>
+      <rect class="block" x="268" y="70" width="124" height="76" rx="14"/>
+      <rect class="block" x="540" y="70" width="124" height="76" rx="14"/>
+      <rect class="block" x="812" y="70" width="124" height="76" rx="14"/>
+    </g>
+    <circle class="node"  cx="82"  cy="108" r="10"/>
+    <circle class="node2" cx="330" cy="108" r="10"/>
+    <circle class="node3" cx="602" cy="108" r="10"/>
+    <circle class="node"  cx="874" cy="108" r="10"/>
+    <text class="mono" x="292" y="100">hash</text>
+    <text class="mono" x="292" y="126">nonce</text>
+    <text class="mono" x="552" y="100">merkle</text>
+    <text class="mono" x="552" y="126">root</text>
+    <text class="mono" x="836" y="100">proof</text>
+    <text class="mono" x="836" y="126">of work</text>
+  </g>
+
+  <text class="title" x="44" y="238">Blockchain Core Lab</text>
+  <text class="sub" x="46" y="280">Blocks · Merkle trees · Proof of work · Wallets — in pure Python stdlib</text>
+  <text class="sub" x="46" y="316">by Mohammad Javad · Telegram @Mmd_9946</text>
+
+  <!-- Mmd / 9946 badge -->
+  <g>
+    <rect x="972" y="196" width="184" height="118" rx="20" fill="url(#accent)"/>
+    <text class="badge" x="1064" y="248" text-anchor="middle">Mmd</text>
+    <text class="badge" x="1064" y="292" text-anchor="middle">9946</text>
+  </g>
+</svg>
