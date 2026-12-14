@@ -17,9 +17,7 @@ Building intelligent systems, games and software for a smarter, safer digital fu
 
 ---
 
-## 🌌 پروژهٔ غول آینده‌محور | Flagship Future Project
-
-### 🧠 [PERSIAN NEXUS AI](https://github.com/reezaya2009k-ui/persian-nexus-ai)
+## 🧠 [PERSIAN NEXUS AI](https://github.com/reezaya2009k-ui/persian-nexus-ai)
 
 سیستم‌عامل چندعاملی فارسی — مغز مکملی که همهٔ پروژه‌های زیر را به هم وصل
 می‌کند: چهار ایجنت متخصص (برنامه‌ریز، پژوهشگر، سازنده، نگهبان امنیت)، حافظهٔ
