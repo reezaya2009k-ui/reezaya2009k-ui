@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner-v4.svg" width="100%" alt="Mohammad Javad — AI Researcher and Cybersecurity Researcher" />
+<img src="./assets/banner-v5.svg" width="100%" alt="Mohammad Javad — AI Researcher and Cybersecurity Researcher" />
 
 ### Mohammad Javad
 
@@ -21,9 +21,11 @@ I build Persian-first intelligent systems, secure digital products and interacti
 
 <br />
 
-**[Flagship](#flagship)** · **[Blockchain](#blockchain)** · **[Selected Work](#selected-work)** · **[Stack](#stack)** · **[Research](#research)** · **[Connect](#connect)**
+**[Flagship](#flagship)** · **[Blockchain](#blockchain)** · **[Selected Work](#selected-work)** · **[Curated Open Source](#curated-open-source)** · **[Stack](#stack)** · **[Research](#research)** · **[Connect](#connect)**
 
 <img src="./assets/typing.svg" width="100%" alt="Building Persian-first AI agents, living strategy worlds and quantum cybersecurity research" />
+
+<img src="./assets/mission-control.svg" width="100%" alt="Mission control — real project statistics" />
 
 </div>
 
@@ -216,7 +218,9 @@ flowchart TD
 
 </div>
 
-## Curated Open Source - AI & Technology
+<a id="curated-open-source"></a>
+
+## ⭐ Curated Open Source — AI & Technology
 
 Projects I follow, learn from and recommend. **All credit belongs to their original owners and contributors** - these are not my projects; this is a curated reading and learning list.
 
