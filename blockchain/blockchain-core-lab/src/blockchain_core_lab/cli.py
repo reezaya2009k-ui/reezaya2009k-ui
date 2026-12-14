@@ -23,6 +23,7 @@ import json
 import sys
 
 from .chain import Blockchain, BlockchainError
+from .constants import DEFAULT_DIFFICULTY, NETWORK_PROTOCOL_VERSION
 from .storage import load_chain, save_chain
 from .wallet import Wallet
 
@@ -48,7 +49,7 @@ def _print_block_summary(chain: Blockchain) -> None:
         print(f"pending: {len(chain.pending_transactions)} transaction(s)")
 
 
-def run_demo(difficulty: int = 3) -> int:
+def run_demo(difficulty: int = DEFAULT_DIFFICULTY) -> int:
     alice = Wallet.create()
     bob = Wallet.create()
     print("Blockchain Core Lab — demo")
@@ -83,14 +84,14 @@ def build_parser() -> argparse.ArgumentParser:
     sub = parser.add_subparsers(dest="command", required=True)
 
     p = sub.add_parser("demo", help="run a self-contained in-memory demo")
-    p.add_argument("--difficulty", type=int, default=3)
+    p.add_argument("--difficulty", type=int, default=DEFAULT_DIFFICULTY)
 
     p = sub.add_parser("wallet", help="create an educational wallet file")
     p.add_argument("--out", required=True, help="path for the wallet JSON")
 
     p = sub.add_parser("init", help="create a new chain file with a genesis block")
     p.add_argument("--file", required=True)
-    p.add_argument("--difficulty", type=int, default=3)
+    p.add_argument("--difficulty", type=int, default=DEFAULT_DIFFICULTY)
     p.add_argument("--genesis-to", help="address receiving the genesis allocation")
     p.add_argument("--genesis-amount", type=_amount, default=100)
 

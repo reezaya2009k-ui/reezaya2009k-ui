@@ -8,6 +8,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from . import __version__
+from .constants import ANALYSIS_PROTOCOL, PROTOCOL_UPGRADE_FREQUENCY, RULESET_VERSION
 from .models import Finding
 
 DISCLAIMER = (
@@ -21,6 +22,9 @@ def build_report(files: list[Path], findings: list[Finding]) -> dict:
     return {
         "tool": "smart-contract-security-lab analyzer",
         "version": __version__,
+        "analysis_protocol": ANALYSIS_PROTOCOL,
+        "ruleset_version": RULESET_VERSION,
+        "protocol_upgrade_frequency_seconds": PROTOCOL_UPGRADE_FREQUENCY,
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "disclaimer": DISCLAIMER,
         "scanned_files": [str(f) for f in files],

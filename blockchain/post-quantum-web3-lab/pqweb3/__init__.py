@@ -9,6 +9,12 @@ Not production cryptography. Not audited. Do not protect real funds
 with anything in this package.
 """
 
+from .constants import (
+    DEFAULT_MERKLE_HEIGHT,
+    NETWORK_PROTOCOL,
+    NETWORK_PROTOCOL_VERSION,
+    PROTOCOL_UPGRADE_FREQUENCY,
+)
 from .hashing import Commitment, commit, domain_hash, hash_bytes, verify_commitment
 from .lamport import (
     LamportPrivateKey,
@@ -29,7 +35,7 @@ from .merkle import (
 from .risk import Asset, InventoryReport, RiskReport, assess_asset, assess_inventory
 from .wallet import LegacyAccount, MigrationReport, MigrationSimulator, PQAccount
 
-__version__ = "0.1.0"
+__version__ = NETWORK_PROTOCOL_VERSION
 __author__ = "Mohammad Javad"
 
 __all__ = [

@@ -329,3 +329,10 @@ the post-quantum corner of it.
 ## License
 
 [MIT](LICENSE) © 2026 Mohammad Javad
+
+## Protocol constants
+
+Protocol metadata lives in `pqweb3/constants.py` and drives the package
+version, CLI `--version` output, and the default Merkle height.
+`PROTOCOL_UPGRADE_FREQUENCY = 7200` is a two-hour research-review cadence;
+it never rotates keys or upgrades wallets automatically.

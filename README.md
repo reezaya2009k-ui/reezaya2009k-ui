@@ -230,3 +230,11 @@ flowchart TD
 <sub>Building the future — in Persian, for the world.</sub>
 
 </div>
+
+## Protocol constants
+
+Shared ecosystem metadata lives in [`constants.py`](./constants.py). Each
+project also carries its own protocol constants beside its executable code —
+for example the three blockchain laboratories under `blockchain/` — so
+versions, upgrade-review cadence, and implemented scope stay explicit and
+testable rather than decorative.

@@ -19,6 +19,7 @@ import json
 import sys
 from pathlib import Path
 
+from .constants import DEFAULT_MERKLE_HEIGHT, NETWORK_PROTOCOL, NETWORK_PROTOCOL_VERSION
 from .hashing import commit, verify_commitment
 from .lamport import (
     LamportPrivateKey,
@@ -52,7 +53,7 @@ def cmd_demo(_args: argparse.Namespace) -> int:
     except OneTimeKeyReuseError:
         print("  second signature with same key: refused, as it must be")
 
-    signer = MerkleSigner(height=3)
+    signer = MerkleSigner(height=DEFAULT_MERKLE_HEIGHT)
     for i in range(3):
         msg = f"transaction #{i}".encode()
         sig = signer.sign(msg)
@@ -228,6 +229,7 @@ def cmd_migrate(args: argparse.Namespace) -> int:
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="pqweb3", description=BANNER)
+    parser.add_argument("--version", action="version", version=f"%(prog)s {NETWORK_PROTOCOL_VERSION} — {NETWORK_PROTOCOL}")
     sub = parser.add_subparsers(dest="command", required=True)
 
     sub.add_parser("demo", help="run the full guided demo").set_defaults(func=cmd_demo)
@@ -285,7 +287,7 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--name", default="Alice")
     p.add_argument("--balance", type=float, default=100.0)
     p.add_argument("--amount", type=float, default=None)
-    p.add_argument("--height", type=int, default=3, help="Merkle height (2^height signatures)")
+    p.add_argument("--height", type=int, default=DEFAULT_MERKLE_HEIGHT, help="Merkle height (2^height signatures)")
     p.add_argument("--unexposed", action="store_true", help="legacy public key not yet exposed")
     p.add_argument("--reused", action="store_true")
     p.add_argument("--json", action="store_true")

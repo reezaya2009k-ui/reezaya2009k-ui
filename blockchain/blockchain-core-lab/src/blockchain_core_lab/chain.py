@@ -11,6 +11,13 @@ import math
 import time
 
 from .block import GENESIS_PREVIOUS_HASH, Block
+from .constants import (
+    DEFAULT_DIFFICULTY,
+    DEFAULT_GENESIS_AMOUNT,
+    DEFAULT_MINING_REWARD,
+    NETWORK_PROTOCOL,
+    NETWORK_PROTOCOL_VERSION,
+)
 from .transaction import SYSTEM_SENDER, Transaction
 
 
@@ -21,10 +28,10 @@ class BlockchainError(ValueError):
 class Blockchain:
     def __init__(
         self,
-        difficulty: int = 3,
-        mining_reward: float = 50,
+        difficulty: int = DEFAULT_DIFFICULTY,
+        mining_reward: float = DEFAULT_MINING_REWARD,
         genesis_recipient: str | None = None,
-        genesis_amount: float = 100,
+        genesis_amount: float = DEFAULT_GENESIS_AMOUNT,
         timestamp: float | None = None,
     ) -> None:
         self.difficulty = difficulty
@@ -204,6 +211,8 @@ class Blockchain:
 
     def to_dict(self) -> dict:
         return {
+            "protocol": NETWORK_PROTOCOL,
+            "protocol_version": NETWORK_PROTOCOL_VERSION,
             "difficulty": self.difficulty,
             "mining_reward": self.mining_reward,
             "blocks": [block.to_dict() for block in self.blocks],

@@ -207,3 +207,9 @@ Built by **Mohammad Javad** — Telegram [@Mmd_9946](https://t.me/Mmd_9946).
 
 [MIT](LICENSE). The vulnerable examples are provided for education; the
 license does not make them safe to deploy.
+
+## Protocol constants
+
+Analyzer and rule-set versions live in `analyzer/constants.py`. Every JSON
+report embeds the analysis protocol, `RULESET_VERSION`, and the documented
+upgrade-review frequency so results remain reproducible across releases.

@@ -177,3 +177,11 @@ notes, see [SECURITY.md](SECURITY.md).
 ---
 
 Built by **Mohammad Javad** · Telegram [@Mmd_9946](https://t.me/Mmd_9946)
+
+## Protocol constants
+
+Protocol metadata lives in `src/blockchain_core_lab/constants.py` and is
+consumed by the package API, chain defaults, CLI defaults, and serialized
+chain metadata. `NETWORK_PROTOCOL_VERSION` is the semantic version of the
+educational rules; `PROTOCOL_UPGRADE_FREQUENCY = 7200` documents a two-hour
+review cadence, not an automatic network upgrade.
