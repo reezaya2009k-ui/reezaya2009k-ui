@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="t d">
+<title id="t">Building the future — in Persian, for the world</title><desc id="d">Animated footer with neural signal and quantum orbit.</desc>
+<defs><linearGradient id="bg" x1="0" x2="1"><stop offset="0" stop-color="#020617"/><stop offset=".55" stop-color="#111827"/><stop offset="1" stop-color="#2e1065"/></linearGradient><linearGradient id="line" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset=".5" stop-color="#818cf8"/><stop offset="1" stop-color="#e879f9" stop-opacity="0"/></linearGradient></defs>
+<rect width="1200" height="150" rx="24" fill="url(#bg)"/>
+<path d="M0 112 C180 76 330 140 540 108 S900 72 1200 112 L1200 150 L0 150Z" fill="#0ea5e9" opacity=".13"><animate attributeName="d" values="M0 112 C180 76 330 140 540 108 S900 72 1200 112 L1200 150 L0 150Z;M0 104 C210 140 380 78 600 114 S930 140 1200 100 L1200 150 L0 150Z;M0 112 C180 76 330 140 540 108 S900 72 1200 112 L1200 150 L0 150Z" dur="7s" repeatCount="indefinite"/></path>
+<g transform="translate(600 48)" fill="none" stroke="#67e8f9" stroke-opacity=".55"><ellipse rx="82" ry="20"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="16s" repeatCount="indefinite"/></ellipse><ellipse rx="82" ry="20" transform="rotate(65)"><animateTransform attributeName="transform" type="rotate" values="65;425" dur="20s" repeatCount="indefinite"/></ellipse><circle r="5" fill="#c4b5fd" stroke="none"><animate attributeName="r" values="4;7;4" dur="2.6s" repeatCount="indefinite"/></circle></g>
+<text x="600" y="108" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="25" font-weight="750" fill="#f8fafc">Building the future — in Persian, for the world.</text>
+<rect x="350" y="124" width="500" height="2" rx="1" fill="url(#line)"><animate attributeName="opacity" values=".35;1;.35" dur="3s" repeatCount="indefinite"/></rect>
+<rect x="1" y="1" width="1198" height="148" rx="23" fill="none" stroke="#38bdf8" stroke-opacity=".25"/>
+</svg>
