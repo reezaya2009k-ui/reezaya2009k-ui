@@ -26,6 +26,12 @@ Building intelligent systems, games and software for a smarter, safer digital fu
 **[🌍 GLOBAL DOMINION](https://github.com/reezaya2009k-ui/global-dominion-rise-of-nations)** ·
 **[💼 AI BUSINESS OS](https://github.com/reezaya2009k-ui/ai-business-os)**
 
+<br />
+
+<a href="https://t.me/Mmd_9946"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+
+**[Stay connected on Telegram: @Mmd_9946](https://t.me/Mmd_9946)**
+
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
