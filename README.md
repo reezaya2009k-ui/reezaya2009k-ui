@@ -23,6 +23,8 @@ I build Persian-first intelligent systems, secure digital products and interacti
 
 **[Flagship](#flagship)** · **[Selected Work](#selected-work)** · **[Stack](#stack)** · **[Research](#research)** · **[Connect](#connect)**
 
+<img src="./assets/typing.svg" width="100%" alt="Building Persian-first AI agents, living strategy worlds and quantum cybersecurity research" />
+
 </div>
 
 ---
@@ -59,6 +61,18 @@ A Persian-first multi-agent AI operating layer connecting games, simulation, edu
 <a id="selected-work"></a>
 
 ## Selected Work
+
+<div align="center">
+
+<a href="https://github.com/reezaya2009k-ui/persian-nexus-ai"><img src="./assets/cards/persian-nexus-ai.svg" width="49%" alt="PERSIAN NEXUS AI" /></a>
+<a href="https://github.com/reezaya2009k-ui/fighter-empire"><img src="./assets/cards/fighter-empire.svg" width="49%" alt="Fighter Empire" /></a>
+<a href="https://github.com/reezaya2009k-ui/global-dominion-rise-of-nations"><img src="./assets/cards/global-dominion.svg" width="49%" alt="GLOBAL DOMINION" /></a>
+<a href="https://github.com/reezaya2009k-ui/ai-business-os"><img src="./assets/cards/ai-business-os.svg" width="49%" alt="AI BUSINESS OS" /></a>
+<a href="https://github.com/reezaya2009k-ui/cs-ai-learning-platform"><img src="./assets/cards/cs-ai-platform.svg" width="49%" alt="CS and AI Learning Platform" /></a>
+<a href="https://github.com/reezaya2009k-ui/neon-fighter"><img src="./assets/cards/neon-fighter.svg" width="49%" alt="Neon Fighter" /></a>
+<a href="https://github.com/reezaya2009k-ui/counter-desert-ops"><img src="./assets/cards/counter-desert-ops.svg" width="49%" alt="Counter: Desert Ops" /></a>
+
+</div>
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -160,6 +174,25 @@ flowchart TD
 - **Living simulations** — games and worlds that evolve, react and remember.
 
 > Real over decorative: no fake buttons, fake connectivity or unfinished mechanics presented as complete. Deep systems, clean interfaces, exact numbers, honest limits.
+
+## Now
+
+- 🧠 Deepening **PERSIAN NEXUS AI** — agents, memory and safety for Persian speakers.
+- 👑 Growing the **Fighter Empire** ecosystem and its Mini App.
+- 🔐 Researching **post-quantum security** and Web3 systems.
+- 🎓 Learning computer science and AI toward university readiness — and building the platform for it.
+
+## Contribution Journey
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/reezaya2009k-ui/reezaya2009k-ui/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/reezaya2009k-ui/reezaya2009k-ui/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/reezaya2009k-ui/reezaya2009k-ui/output/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
 
 <a id="connect"></a>
 
