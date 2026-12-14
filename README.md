@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Mohammad Javad Nakamoto — AI Researcher and Cybersecurity Researcher" />
+<img src="./assets/banner-v3.svg" width="100%" alt="Mohammad Javad — AI Researcher and Cybersecurity Researcher" />
 
-### Mohammad Javad Nakamoto
+### Mohammad Javad
 
 **AI Researcher · Cybersecurity Researcher**
 
