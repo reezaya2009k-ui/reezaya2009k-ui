@@ -1,6 +1,6 @@
 # Mohammad Javad Alinaghi 👋
 
-عضو جامعه Ai فارسی زبانان و محقق web3 و امنیت سایبری کوانتومی
+Member of the Persian-speaking AI community and a Web3 and quantum cybersecurity researcher.
 
 Builder of Persian games and software — from Telegram bots and Mini Apps to a geopolitical simulator and smart accounting.
 
