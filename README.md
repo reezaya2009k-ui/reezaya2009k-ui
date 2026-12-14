@@ -182,15 +182,11 @@ flowchart TD
 - 🔐 Researching **post-quantum security** and Web3 systems.
 - 🎓 Learning computer science and AI toward university readiness — and building the platform for it.
 
-## Contribution Journey
+## Building Journey
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/reezaya2009k-ui/reezaya2009k-ui/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/reezaya2009k-ui/reezaya2009k-ui/output/github-contribution-grid-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/reezaya2009k-ui/reezaya2009k-ui/output/github-contribution-grid-snake.svg" />
-</picture>
+<img src="./assets/journey.svg" width="100%" alt="Mmd 9946 building journey" />
 
 </div>
 
