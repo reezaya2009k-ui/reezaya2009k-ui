@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-labelledby="title desc">
+  <title id="title">Capability map — AI agents, LLM, RAG, quantum security, Web3, cloud, games and Persian UX</title>
+  <desc id="desc">Animated orbital map of Mohammad Javad Nakamoto's research and engineering domains.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#020617"/><stop offset=".55" stop-color="#0b1220"/><stop offset="1" stop-color="#1e1145"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset=".55" stop-color="#818cf8"/><stop offset="1" stop-color="#e879f9"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#38bdf8" stop-opacity=".4"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#7dd3fc" stroke-opacity=".06"/></pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000" flood-opacity=".42"/></filter>
+  </defs>
+  <rect width="1200" height="540" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="540" rx="28" fill="url(#grid)"/>
+  <circle cx="600" cy="270" r="285" fill="url(#glow)"/>
+
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="600" y="52" text-anchor="middle" font-size="15" font-weight="850" letter-spacing="5" fill="#7dd3fc">RESEARCH · ENGINEERING · FUTURE SYSTEMS</text>
+    <text x="600" y="88" text-anchor="middle" font-size="31" font-weight="850" fill="#f8fafc">The Capability Orbit</text>
+  </g>
+
+  <!-- orbital paths -->
+  <g transform="translate(600 292)" fill="none">
+    <ellipse rx="430" ry="158" stroke="#22d3ee" stroke-opacity=".2" stroke-dasharray="4 10"><animateTransform attributeName="transform" type="rotate" values="-4;356" dur="55s" repeatCount="indefinite"/></ellipse>
+    <ellipse rx="330" ry="190" stroke="#a78bfa" stroke-opacity=".18" stroke-dasharray="3 9"><animateTransform attributeName="transform" type="rotate" values="8;-352" dur="48s" repeatCount="indefinite"/></ellipse>
+    <circle r="112" stroke="#38bdf8" stroke-opacity=".18"/>
+  </g>
+
+  <!-- connectors -->
+  <g stroke="url(#line)" stroke-opacity=".42" stroke-width="1.5">
+    <path d="M600 292 205 165"/><path d="M600 292 405 145"/><path d="M600 292 795 145"/><path d="M600 292 995 165"/>
+    <path d="M600 292 205 425"/><path d="M600 292 405 448"/><path d="M600 292 795 448"/><path d="M600 292 995 425"/>
+  </g>
+  <g fill="#67e8f9">
+    <circle cx="402" cy="228" r="4"><animate attributeName="opacity" values=".2;1;.2" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="502" cy="218" r="4" fill="#c4b5fd"><animate attributeName="opacity" values="1;.2;1" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="698" cy="218" r="4" fill="#f0abfc"><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="798" cy="228" r="4"><animate attributeName="opacity" values="1;.2;1" dur="2.9s" repeatCount="indefinite"/></circle>
+    <circle cx="402" cy="358" r="4" fill="#34d399"><animate attributeName="opacity" values=".2;1;.2" dur="2.7s" repeatCount="indefinite"/></circle>
+    <circle cx="798" cy="358" r="4" fill="#fbbf24"><animate attributeName="opacity" values="1;.2;1" dur="2.3s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- node cards -->
+  <g font-family="Inter, Segoe UI, Arial, sans-serif" text-anchor="middle" filter="url(#shadow)">
+    <g><rect x="92" y="118" width="226" height="94" rx="20" fill="#081426" stroke="#155e75"/><text x="205" y="157" font-size="30">🤖</text><text x="205" y="188" font-size="18" font-weight="800" fill="#e0f2fe">AI Agents</text></g>
+    <g><rect x="292" y="98" width="226" height="94" rx="20" fill="#100b2e" stroke="#5b21b6"/><text x="405" y="137" font-size="30">🧠</text><text x="405" y="168" font-size="18" font-weight="800" fill="#ede9fe">LLM Systems</text></g>
+    <g><rect x="682" y="98" width="226" height="94" rx="20" fill="#071d2b" stroke="#0369a1"/><text x="795" y="137" font-size="30">🔎</text><text x="795" y="168" font-size="18" font-weight="800" fill="#e0f2fe">RAG &amp; Memory</text></g>
+    <g><rect x="882" y="118" width="226" height="94" rx="20" fill="#160f35" stroke="#7c3aed"/><text x="995" y="157" font-size="30">⚛️</text><text x="995" y="188" font-size="18" font-weight="800" fill="#ede9fe">Quantum Security</text></g>
+
+    <g><rect x="92" y="378" width="226" height="94" rx="20" fill="#2a1a05" stroke="#b45309"/><text x="205" y="417" font-size="30">⛓️</text><text x="205" y="448" font-size="18" font-weight="800" fill="#fef3c7">Web3 &amp; Blockchain</text></g>
+    <g><rect x="292" y="401" width="226" height="94" rx="20" fill="#06251f" stroke="#047857"/><text x="405" y="440" font-size="30">🛡️</text><text x="405" y="471" font-size="18" font-weight="800" fill="#d1fae5">Cybersecurity</text></g>
+    <g><rect x="682" y="401" width="226" height="94" rx="20" fill="#2b1207" stroke="#c2410c"/><text x="795" y="440" font-size="30">☁️</text><text x="795" y="471" font-size="18" font-weight="800" fill="#ffedd5">Cloud &amp; APIs</text></g>
+    <g><rect x="882" y="378" width="226" height="94" rx="20" fill="#2b0a24" stroke="#a21caf"/><text x="995" y="417" font-size="30">🎮</text><text x="995" y="448" font-size="18" font-weight="800" fill="#fae8ff">Living Simulations</text></g>
+  </g>
+
+  <!-- center core -->
+  <g transform="translate(600 292)" filter="url(#shadow)">
+    <polygon points="0,-92 80,-46 80,46 0,92 -80,46 -80,-46" fill="#071426" stroke="url(#line)" stroke-width="2.2"/>
+    <polygon points="0,-76 66,-38 66,38 0,76 -66,38 -66,-38" fill="none" stroke="#38bdf8" stroke-opacity=".24"/>
+    <text y="-18" text-anchor="middle" font-size="34">✦</text>
+    <text y="18" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="900" letter-spacing="2" fill="#f8fafc">PERSIAN</text>
+    <text y="44" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="900" letter-spacing="4" fill="#7dd3fc">NEXUS</text>
+    <circle cy="-92" r="5" fill="#fbbf24"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="538" rx="27" fill="none" stroke="#38bdf8" stroke-opacity=".28"/>
+</svg>
