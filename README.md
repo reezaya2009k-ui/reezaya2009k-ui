@@ -110,6 +110,22 @@ A Persian-first multi-agent AI operating layer connecting games, simulation, edu
 
 </div>
 
+
+## Ecosystem at a Glance
+
+```mermaid
+flowchart TD
+    N[🧠 PERSIAN NEXUS AI<br/>agents · memory · RAG · safety]
+    N --> F[👑 Fighter Empire]
+    N --> G[🌍 GLOBAL DOMINION]
+    N --> L[🎓 CS & AI Platform]
+    N --> B[💼 AI BUSINESS OS]
+    N --> A[🔥 Neon Fighter]
+    N --> C[🎯 Counter: Desert Ops]
+```
+
+**Now building:** Persian AI agents with memory and guardrails, living strategy worlds, and secure systems for a post-quantum future.
+
 <a id="research"></a>
 
 ## Research
