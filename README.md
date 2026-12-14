@@ -69,6 +69,30 @@ A Persian-first multi-agent AI operating layer connecting games, simulation, edu
 | 🔥 [**Neon Fighter**](https://github.com/reezaya2009k-ui/neon-fighter) | Mobile action game — enemy waves, boss battles, multiple weapons and roguelike upgrades | JavaScript · Canvas |
 | 🎯 [**Counter: Desert Ops**](https://github.com/reezaya2009k-ui/counter-desert-ops) | Browser FPS — desert map, tactical bots, equipment economy and mobile controls | JavaScript · Canvas · Bot AI |
 
+<a id="collaboration"></a>
+
+## Collaboration — [Fighter Radar | فایتر رادار](https://t.me/fighter_radar)
+
+<div align="center">
+
+<a href="https://t.me/fighter_radar"><img src="./assets/fighter-radar-logo.png" width="180" alt="Fighter Radar | فایتر رادار" /></a>
+
+### Fighter Radar | فایتر رادار
+
+**[@fighter_radar](https://t.me/fighter_radar)**
+
+</div>
+
+Proud to collaborate with **Fighter Radar**, creating branded vertical video content for its audience — from fast, visual news summaries and channel introductions to memorial clips that keep important names and stories alive. The work combines cinematic motion, clear Persian storytelling and a consistent Fighter Radar identity in every frame.
+
+با افتخار در کنار **فایتر رادار**؛ ساخت محتوای ویدیویی برنددار، خلاصه‌های خبری تصویری، کلیپ‌های یادبود و معرفی کانال — با حرکت سینمایی، روایت فارسی روشن و هویتی یکدست در تمام قاب‌ها. صدایی برای مردم ایران، با احترام به حقیقت و حافظهٔ جمعی.
+
+<div align="center">
+
+**[Join Fighter Radar on Telegram →](https://t.me/fighter_radar)**
+
+</div>
+
 <a id="stack"></a>
 
 ## Stack
