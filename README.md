@@ -216,6 +216,28 @@ flowchart TD
 
 </div>
 
+## Curated Open Source - AI & Technology
+
+Projects I follow, learn from and recommend. **All credit belongs to their original owners and contributors** - these are not my projects; this is a curated reading and learning list.
+
+| Project | Owner | Stars* | Why it matters |
+|---|---|---:|---|
+| [build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | codecrafters-io | 569k | Master programming by recreating technologies from scratch |
+| [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | freeCodeCamp | 460k | Free CS curriculum and open-source learning platform |
+| [TensorFlow](https://github.com/tensorflow/tensorflow) | tensorflow | 201k | End-to-end machine-learning framework |
+| [Ollama](https://github.com/ollama/ollama) | ollama | 190k | Run large language models locally |
+| [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | Significant-Gravitas | 188k | Autonomous AI agents and workflows |
+| [prompts.chat](https://github.com/f/prompts.chat) | f | 180k | Community prompt library and prompt engineering |
+| [Transformers](https://github.com/huggingface/transformers) | huggingface | 169k | State-of-the-art models for text, vision and audio |
+| [Dify](https://github.com/langgenius/dify) | langgenius | 163k | Agentic workflows and RAG pipelines |
+| [Open WebUI](https://github.com/open-webui/open-webui) | open-webui | 161k | Self-hosted AI chat interface |
+| [LangChain](https://github.com/langchain-ai/langchain) | langchain-ai | 150k | Agent engineering platform |
+| [LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) | rasbt | 109k | Build a ChatGPT-like LLM step by step |
+| [PyTorch](https://github.com/pytorch/pytorch) | pytorch | 105k | Deep learning with GPU acceleration |
+| [AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners) | microsoft | 71k | 12-week AI curriculum for everyone |
+
+<sub>*Approximate star counts when curated; see each repository for the live count and license.</sub>
+
 <a id="connect"></a>
 
 ## Connect
