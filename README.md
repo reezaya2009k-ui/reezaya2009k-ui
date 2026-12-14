@@ -16,7 +16,6 @@ Builder of Persian games and software — from Telegram bots and Mini Apps to a 
 - 💼 [AI BUSINESS OS](https://github.com/reezaya2009k-ui/ai-business-os) — حسابداری هوشمند
 - 🔥 [Neon Fighter](https://github.com/reezaya2009k-ui/neon-fighter) — بازی اکشن موبایلی
 - 🎯 [Counter: Desert Ops](https://github.com/reezaya2009k-ui/counter-desert-ops) — بازی تیراندازی مرورگری
-- ⏱️ [Timer Gallery Bot](https://github.com/reezaya2009k-ui/timer-gallery-bot) — ربات گالری تایمری تلگرام
 
 ## 🛠️ مهارت‌ها | Skills
 Python · JavaScript · TypeScript · HTML/CSS · Telegram Bot API · Cloudflare · Game Design · AI Integration
