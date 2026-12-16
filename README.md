@@ -1,65 +1,82 @@
 <div align="center">
 
-<img src="./assets/banner-v5.svg" width="100%" alt="Mohammad Javad — AI Researcher and Cybersecurity Researcher" />
+<img src="./assets/banner-v6.svg" width="100%" alt="MMD — Next-Gen Developer · Mohammad Javad" />
 
 ### Mohammad Javad
 
-**AI Researcher · Cybersecurity Researcher**
+**AI Researcher · Cybersecurity Researcher · Full-Stack Developer**
 
 Member of the Persian-speaking AI community and a Web3 and quantum cybersecurity researcher.
 
-I build Persian-first intelligent systems, secure digital products and interactive worlds — with real, working mechanics rather than decorative features.
-
-<br />
-
 ![AI Agents](https://img.shields.io/badge/AI-Agents-4F46E5?style=for-the-badge&logo=openai&logoColor=white)
-![LLM](https://img.shields.io/badge/LLM-Systems-7C3AED?style=for-the-badge&logo=huggingface&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-%26%20Memory-0891B2?style=for-the-badge)
-![Quantum Security](https://img.shields.io/badge/Quantum-Cybersecurity-6D28D9?style=for-the-badge)
-![Web3](https://img.shields.io/badge/Web3-Research-B45309?style=for-the-badge&logo=ethereum&logoColor=white)
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Research-065F46?style=for-the-badge)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Research-0891B2?style=for-the-badge)
+![Blockchain](https://img.shields.io/badge/Blockchain-Web3-7C3AED?style=for-the-badge&logo=ethereum&logoColor=white)
+![Quantum](https://img.shields.io/badge/Quantum-Security-6D28D9?style=for-the-badge)
+![Open to Collaborate](https://img.shields.io/badge/Open_to-Collaborate-047857?style=for-the-badge)
 
-<br />
-
-**[Flagship](#flagship)** · **[Blockchain](#blockchain)** · **[Selected Work](#selected-work)** · **[Curated Open Source](#curated-open-source)** · **[Stack](#stack)** · **[Research](#research)** · **[Connect](#connect)**
+**[About](#about)** · **[Featured Projects](#featured-projects)** · **[Tech Arsenal](#tech-arsenal)** · **[GitHub Stats](#github-stats)** · **[Contribution](#contribution)** · **[Contact](#contact)**
 
 <img src="./assets/typing.svg" width="100%" alt="Building Persian-first AI agents, living strategy worlds and quantum cybersecurity research" />
 
-<img src="./assets/mission-control.svg" width="100%" alt="Mission control — real project statistics" />
-
 </div>
 
----
-
-## Focus
+<a id="about"></a>
 
 <table>
-  <tr>
-    <td width="33%" align="center"><h3>🤖 Intelligent Systems</h3>AI agents, LLM integration, RAG and persistent memory for Persian-first products.</td>
-    <td width="33%" align="center"><h3>🛡️ Security Research</h3>Cybersecurity, quantum-security research and resilient, guardrailed architecture.</td>
-    <td width="33%" align="center"><h3>🌍 Interactive Worlds</h3>Strategy games, geopolitical simulation and living Telegram ecosystems.</td>
-  </tr>
+<tr>
+<td width="50%"><img src="./assets/panel-about.svg" width="100%" alt="About Me" /></td>
+<td width="50%"><img src="./assets/panel-stats.svg" width="100%" alt="GitHub Stats — real numbers" /></td>
+</tr>
 </table>
 
-<a id="flagship"></a>
+<a id="featured-projects"></a>
 
-## Flagship — [PERSIAN NEXUS AI](https://github.com/reezaya2009k-ui/persian-nexus-ai)
+## 🚀 Featured Projects
 
-A Persian-first multi-agent AI operating layer connecting games, simulation, education and smart accounting into one ecosystem: four specialist agents, persistent memory, transparent knowledge retrieval, a safety gate, a Persian RTL web interface and a REST API. Runnable with no external dependencies.
+<table>
+<tr>
+<td width="25%" align="center"><a href="https://github.com/reezaya2009k-ui/persian-nexus-ai"><img src="./assets/cards/persian-nexus-ai.svg" width="100%" alt="PERSIAN NEXUS AI" /></a><br/><b>PERSIAN NEXUS AI</b><br/>Persian-first multi-agent AI OS — memory, RAG, safety gate, RTL UI & API.<br/>⭐ 1 · Python</td>
+<td width="25%" align="center"><a href="https://github.com/reezaya2009k-ui/fighter-empire"><img src="./assets/cards/fighter-empire.svg" width="100%" alt="Fighter Empire" /></a><br/><b>Fighter Empire</b><br/>Persian Telegram strategy game — bot & Mini App, economy, wars, AI advisors.<br/>⭐ 1 · Python</td>
+<td width="25%" align="center"><a href="https://github.com/reezaya2009k-ui/global-dominion-rise-of-nations"><img src="./assets/cards/global-dominion.svg" width="100%" alt="GLOBAL DOMINION" /></a><br/><b>GLOBAL DOMINION</b><br/>Grand-strategy geopolitical simulator — 40 nations, diplomacy, living cities.<br/>⭐ 1 · JavaScript</td>
+<td width="25%" align="center"><a href="https://github.com/reezaya2009k-ui/ai-business-os"><img src="./assets/cards/ai-business-os.svg" width="100%" alt="AI BUSINESS OS" /></a><br/><b>AI BUSINESS OS</b><br/>Persian smart accounting & business OS — sales, inventory, payroll, AI assistant.<br/>⭐ 1 · JavaScript</td>
+</tr>
+<tr>
+<td width="25%" align="center"><a href="https://github.com/reezaya2009k-ui/cs-ai-learning-platform"><img src="./assets/cards/cs-ai-platform.svg" width="100%" alt="CS & AI Platform" /></a><br/><b>CS & AI Platform</b><br/>Persian CS & AI learning platform — 48 lessons, in-browser Python lab.<br/>⭐ 1 · TypeScript</td>
+<td width="25%" align="center"><a href="https://github.com/reezaya2009k-ui/neon-fighter"><img src="./assets/cards/neon-fighter.svg" width="100%" alt="Neon Fighter" /></a><br/><b>Neon Fighter</b><br/>Neon mobile action game — joystick, enemy waves, boss fights, roguelike upgrades.<br/>⭐ 1 · JavaScript</td>
+<td width="25%" align="center"><a href="https://github.com/reezaya2009k-ui/counter-desert-ops"><img src="./assets/cards/counter-desert-ops.svg" width="100%" alt="Counter: Desert Ops" /></a><br/><b>Counter: Desert Ops</b><br/>Browser FPS in a desert arena — A/B sites, bots, radar, killfeed.<br/>⭐ 1 · Three.js</td>
+<td width="25%" align="center"><a href="./blockchain"><img src="./assets/cards/blockchain-core-lab.svg" width="100%" alt="Blockchain Labs" /></a><br/><b>Blockchain Labs</b><br/>Blockchain core, smart-contract security & post-quantum Web3 labs.<br/>⭐ 1 · Python</td>
+</tr>
+</table>
+
+<a id="tech-arsenal"></a>
+
+<img src="./assets/panel-tech.svg" width="100%" alt="Tech Arsenal" />
+
+<a id="github-stats"></a>
+
+## ▦ GitHub Stats
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Multi-Agent](https://img.shields.io/badge/Multi--Agent-Systems-4F46E5?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-Knowledge%20Retrieval-0891B2?style=flat-square)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![REST API](https://img.shields.io/badge/REST-API-0F766E?style=flat-square)
-![AI Safety](https://img.shields.io/badge/AI-Safety%20Guardrails-047857?style=flat-square)
+| ⭐ Total Stars | 🍴 Total Forks | 📦 Public Repositories | 🧪 Python Tests |
+|:---:|:---:|:---:|:---:|
+| **8** | **0** | **8** | **97 passing** |
 
-**[Explore PERSIAN NEXUS AI →](https://github.com/reezaya2009k-ui/persian-nexus-ai)**
+*Real numbers only — no inflated stats. Growing in public, one real project at a time.*
 
 </div>
 
+<a id="contribution"></a>
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="./assets/journey.svg" width="100%" alt="Building journey" />
+
+**Now:** Persian-first AI agents · Telegram game ecosystems · Blockchain & quantum-security research · CS/AI university readiness
+
+</div>
 
 <a id="blockchain"></a>
 
@@ -110,8 +127,6 @@ I learn protocols by building them. These labs are small enough to read, real en
 | 🔥 [**Neon Fighter**](https://github.com/reezaya2009k-ui/neon-fighter) | Mobile action game — enemy waves, boss battles, multiple weapons and roguelike upgrades | JavaScript · Canvas |
 | 🎯 [**Counter: Desert Ops**](https://github.com/reezaya2009k-ui/counter-desert-ops) | Browser FPS — desert map, tactical bots, equipment economy and mobile controls | JavaScript · Canvas · Bot AI |
 
-<a id="collaboration"></a>
-
 ## Collaboration — [Fighter Radar | فایتر رادار](https://t.me/fighter_radar)
 
 <div align="center">
@@ -131,90 +146,6 @@ Proud to collaborate with **Fighter Radar**, creating branded vertical video con
 <div align="center">
 
 **[Join Fighter Radar on Telegram →](https://t.me/fighter_radar)**
-
-</div>
-
-<a id="stack"></a>
-
-## Stack
-
-**Building with**
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white)
-![Telegram Bot API](https://img.shields.io/badge/Telegram%20Bot%20API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-</div>
-
-**Researching & exploring**
-
-<div align="center">
-
-![AI Agents](https://img.shields.io/badge/AI-Agents-4F46E5?style=for-the-badge&logo=openai&logoColor=white)
-![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent-Systems-6D28D9?style=for-the-badge)
-![Quantum Cybersecurity](https://img.shields.io/badge/Quantum-Cybersecurity-6D28D9?style=for-the-badge)
-![Post-Quantum Cryptography](https://img.shields.io/badge/Post--Quantum-Cryptography-581C87?style=for-the-badge)
-![Web3](https://img.shields.io/badge/Web3-Research-B45309?style=for-the-badge&logo=ethereum&logoColor=white)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-</div>
-
-
-## Ecosystem at a Glance
-
-```mermaid
-flowchart TD
-    N[🧠 PERSIAN NEXUS AI<br/>agents · memory · RAG · safety]
-    N --> F[👑 Fighter Empire]
-    N --> G[🌍 GLOBAL DOMINION]
-    N --> L[🎓 CS & AI Platform]
-    N --> B[💼 AI BUSINESS OS]
-    N --> A[🔥 Neon Fighter]
-    N --> C[🎯 Counter: Desert Ops]
-```
-
-**Now building:** Persian AI agents with memory and guardrails, living strategy worlds, and secure systems for a post-quantum future.
-
-<a id="research"></a>
-
-## Research
-
-- **Persian AI agents** — multi-agent systems that understand, remember and serve Persian speakers.
-- **Quantum security** — how systems stay trustworthy in a post-quantum world.
-- **Web3 systems** — decentralized products where security and usability come first.
-- **Living simulations** — games and worlds that evolve, react and remember.
-
-> Real over decorative: no fake buttons, fake connectivity or unfinished mechanics presented as complete. Deep systems, clean interfaces, exact numbers, honest limits.
-
-## Now
-
-- 🧠 Deepening **PERSIAN NEXUS AI** — agents, memory and safety for Persian speakers.
-- 👑 Growing the **Fighter Empire** ecosystem and its Mini App.
-- ⛓️ Building **blockchain protocol labs** — consensus mechanics, contract security and post-quantum wallet migration.
-- 🔐 Researching **post-quantum security** and Web3 systems.
-- 🎓 Learning computer science and AI toward university readiness — and building the platform for it.
-
-## Building Journey
-
-<div align="center">
-
-<img src="./assets/journey.svg" width="100%" alt="Mmd 9946 building journey" />
 
 </div>
 
@@ -242,25 +173,19 @@ Projects I follow, learn from and recommend. **All credit belongs to their origi
 
 <sub>*Approximate star counts when curated; see each repository for the live count and license.</sub>
 
-<a id="connect"></a>
 
-## Connect
+<a id="contact"></a>
+
+## ✦ Contact
+
+<a href="https://t.me/Mmd_9946"><img src="./assets/panel-contact.svg" width="100%" alt="Let's Connect — Telegram @Mmd_9946" /></a>
 
 <div align="center">
 
-<a href="https://t.me/Mmd_9946"><img src="https://img.shields.io/badge/Telegram-@Mmd__9946-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram @Mmd_9946" /></a>
-<a href="https://github.com/reezaya2009k-ui?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories" /></a>
+Stay connected on Telegram: **[@Mmd_9946](https://t.me/Mmd_9946)** · X: **[@Mamad7k](https://x.com/Mamad7k)**
 
-**[Stay connected on Telegram: @Mmd_9946](https://t.me/Mmd_9946)**
+*TECHNOLOGY · INNOVATION · A BETTER TOMORROW*
 
-<sub>Building the future — in Persian, for the world.</sub>
+<img src="./assets/footer.svg" width="100%" alt="Mmd 9946" />
 
 </div>
-
-## Protocol constants
-
-Shared ecosystem metadata lives in [`constants.py`](./constants.py). Each
-project also carries its own protocol constants beside its executable code —
-for example the three blockchain laboratories under `blockchain/` — so
-versions, upgrade-review cadence, and implemented scope stay explicit and
-testable rather than decorative.

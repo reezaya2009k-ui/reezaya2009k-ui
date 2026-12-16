@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="300" viewBox="0 0 1140 300">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050b1d"/><stop offset="1" stop-color="#12082e"/></linearGradient>
+<linearGradient id="n" x1="0" x2="1"><stop offset="0" stop-color="#00e5ff"/><stop offset="1" stop-color="#b388ff"/></linearGradient></defs>
+<rect x="2" y="2" width="1136" height="296" rx="18" fill="url(#g)" stroke="url(#n)" stroke-width="2"/>
+<text x="28" y="44" font-family="Arial" font-size="25" font-weight="800" fill="#ffffff">&lt;/&gt; Tech Arsenal</text>
+<rect x="28" y="56" width="90" height="4" rx="2" fill="#00e5ff"/><text x="28" y="78" font-family="Arial" font-size="21" fill="#d6f3ff">Python   ·   JavaScript   ·   TypeScript</text><text x="28" y="120" font-family="Arial" font-size="21" fill="#d6f3ff">HTML5   ·   CSS3   ·   SQL</text><text x="28" y="162" font-family="Arial" font-size="21" fill="#d6f3ff">SQLite   ·   Cloudflare   ·   Telegram Bots</text><text x="28" y="204" font-family="Arial" font-size="21" fill="#d6f3ff">Three.js   ·   Git   ·   Linux</text><text x="28" y="246" font-family="Arial" font-size="16" fill="#b39ddb">Exploring: C#/Unity · Rust · Go · Solidity · Quantum Security</text></svg>
